@@ -15,4 +15,6 @@ app.get("/read",function(req,res){
   res.send("done")
   console.log(data)
 })
-app.listen(3000)
+app.listen(3000,()=>{
+  console.log("server is running")
+})
